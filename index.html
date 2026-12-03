@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Le savais-tu ? - Vaccins & Burundi</title>
+<title>Did You Know? - Vaccines & Burundi</title>
 <style>
   body { font-family: Arial; text-align: center; background: #e8f5e9; padding: 40px; }
   .box { background: white; padding: 30px; border-radius: 20px; max-width: 500px; margin: auto; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
@@ -14,21 +14,21 @@
 </head>
 <body>
   <div class="box">
-    <h1>💉 Le savais-tu ?</h1>
-    <p id="fact">Clique sur le bouton pour découvrir un fait !</p>
-    <button onclick="newFact()">Nouveau fait ✨</button>
-    <p class="footer">Fait par Marie-Rose - Master en Vaccinologie - Burundi 🇧🇮</p>
+    <h1>💉 Did You Know?</h1>
+    <p id="fact">Click the button to discover a fact!</p>
+    <button onclick="newFact()">New Fact ✨</button>
+    <p class="footer">Made by Marie-Rose - Master's in Vaccinology - Burundi 🇧🇮</p>
   </div>
 <script>
 const facts = [
-  "Le premier vaccin a été créé en 1796 contre la variole.",
-  "Les vaccins ont permis d'éliminer la variole dans le monde entier en 1980.",
-  "Au Burundi, le PEV vaccine les enfants contre plus de 10 maladies.",
-  "Un vaccin entraîne ton corps à se défendre sans tomber malade.",
-  "Le BCG, contre la tuberculose, est l'un des vaccins les plus utilisés au monde.",
-  "La chaîne du froid garde les vaccins entre 2°C et 8°C pour qu'ils restent efficaces.",
-  "Grâce aux vaccins, la rougeole a diminué de plus de 80% dans le monde.",
-  "Se faire vacciner protège aussi les autres : c'est l'immunité collective."
+  "The first vaccine was created in 1796 against smallpox.",
+  "Vaccines helped eradicate smallpox worldwide in 1980.",
+  "In Burundi, the EPI vaccinates children against more than 10 diseases.",
+  "A vaccine trains your body to defend itself without getting sick.",
+  "BCG, against tuberculosis, is one of the most used vaccines in the world.",
+  "The cold chain keeps vaccines between 2°C and 8°C so they stay effective.",
+  "Thanks to vaccines, measles has decreased by more than 80% worldwide.",
+  "Getting vaccinated also protects others: this is herd immunity."
 ];
 function newFact() {
   const random = Math.floor(Math.random() * facts.length);
