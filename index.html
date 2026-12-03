@@ -1,11 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>My first website</title>
+<meta charset="UTF-8">
+<title>Le savais-tu ? - Vaccins & Burundi</title>
+<style>
+  body { font-family: Arial; text-align: center; background: #e8f5e9; padding: 40px; }
+  .box { background: white; padding: 30px; border-radius: 20px; max-width: 500px; margin: auto; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+  h1 { color: #2e7d32; }
+  #fact { font-size: 20px; margin: 20px 0; }
+  button { background: #2e7d32; color: white; border: none; padding: 12px 25px; border-radius: 10px; font-size: 16px; cursor: pointer; }
+  .footer { margin-top: 20px; font-size: 13px; color: #555; }
+</style>
 </head>
 <body>
-<h1>Hello, it's Marie-Rose!</h1>
-<p>Welcome to my first website.</p>
-<button onclick="alert('Well done! You clicked!')">Click here</button>
+  <div class="box">
+    <h1>💉 Le savais-tu ?</h1>
+    <p id="fact">Clique sur le bouton pour découvrir un fait !</p>
+    <button onclick="newFact()">Nouveau fait ✨</button>
+    <p class="footer">Fait par Marie-Rose - Master en Vaccinologie - Burundi 🇧🇮</p>
+  </div>
+<script>
+const facts = [
+  "Le premier vaccin a été créé en 1796 contre la variole.",
+  "Les vaccins ont permis d'éliminer la variole dans le monde entier en 1980.",
+  "Au Burundi, le PEV vaccine les enfants contre plus de 10 maladies.",
+  "Un vaccin entraîne ton corps à se défendre sans tomber malade.",
+  "Le BCG, contre la tuberculose, est l'un des vaccins les plus utilisés au monde.",
+  "La chaîne du froid garde les vaccins entre 2°C et 8°C pour qu'ils restent efficaces.",
+  "Grâce aux vaccins, la rougeole a diminué de plus de 80% dans le monde.",
+  "Se faire vacciner protège aussi les autres : c'est l'immunité collective."
+];
+function newFact() {
+  const random = Math.floor(Math.random() * facts.length);
+  document.getElementById("fact").innerText = facts[random];
+}
+</script>
 </body>
 </html>
